@@ -1,0 +1,17 @@
+.agents/
+.codex/
+
+Template_domingo_28/.env
+Template_domingo_28/charts/
+Template_domingo_28/__pycache__/
+Template_domingo_28/indicadores/__pycache__/
+**/.env
+**/__pycache__/
+**/*.py[cod]
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+.DS_Store
+Thumbs.db
